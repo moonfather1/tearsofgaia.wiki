@@ -1,14 +1,41 @@
 asd aas as ad
 asdasd
-Obtaining gems
-asdasdsd
 
-| Item         | Price     | # In stock |
-|--------------|-----------|------------|
-| Juicy Apples | 1.99      | *7*        |
-| Bananas      | **1.89**  | 5234       |
+## Obtaining gems
 
-Not good enough for you?
+There is no worldgen. These special gems drop when player mines a diamond or emerald ore block (configurable in config file).
+
+## Gem usage and effects
+
+Gem's essence can be imbued into your tools and armor on an anvil for a cost of 1 xp level.
+You can not mix elements.
+
+Tables below list special properties of elemental tools. All of them, regardless of element have one shared property: they do not despawn in world. Thrown elemental tridents/javelins lodged into a block never despawn, regardless of element.
+
+| gem:        | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/earth.png)  Earth gem |
+|:------------|:----------|
+| effect:     | increases the level of Unbreaking enchantment. may be applies up to three times. |
+| conditions: | item can receive Unbreaking enchantment but doesn't have max level. non-elemental or already imbued with earth element.      |
+| developer's tip: | apply this \*after\* you have all the enchantments you can fit onto a tool - adding only costs 1 xp level. |
+
+| gem:        | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/water.png)  Water gem |
+|:------------|:----------|
+| effect:     | adds one level of *Smith's triumph* enchantment (see two paragraphs forward for details). removes curses and half the damage. |
+| conditions: | item is enchantable or enchanted. item is damageable. item is not elemental already.      |
+
+| gem:        | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/air.png)  Air gem |
+|:------------|:----------|
+| effect:     | item starts floating if it ends up below minimum build height. it will float at low (but accessible) y-level until retrieved. |
+| conditions: | item is not stackable. item is not elemental. |
+| note:       | thrown tridents (and tetra javelins) that end up in void will return to player, even without loyalty. |
+| developer's tip: | fishing rod can be useful to get that pickaxe you dropped next to a hole in bedrock. |
+
+| gem:        | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/fire.png)  Fire gem |
+|:------------|:----------|
+| effect:     | item is immune to fire, similar to netherite tools. |
+| conditions: | item is not stackable. item is not elemental. |
+
+## Not good enough for you?
 Well then there are level 2 gems. Unless you turn them off in config file (they are allowed by default).
 If you didn't turn them off, they are craftable (common crafting table).
 Here's a list of what they do:
@@ -19,31 +46,23 @@ Here's a list of what they do:
 | conditions: | item already has earth gem imbued; it can be level 2 as long as level of enchantment is less than three.      |
 | notes:      | this gem can be applied multiple times increasing enchantment level up to a maximum of three. it can "refill" enchantment after its level drops. |
 
-| gem          | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/earth.png)  Earth gem, level 2     |
-|:------------|:----------|
-| effect:     | increases the level of Soulbound enchantment (see next paragraph for details) |
-| conditions: | item already has earth gem imbued; it can be level 2 as long as level of enchantment is less than three.      |
-| notes:      | this gem can be applied multiple times increasing enchantment level up to a maximum of three. it can "refill" enchantment after its level drops. |
-
 | gem:             | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/water.png)  Water gem, level 2     |
 |:-----------------|:----------|
-| effect:          | * increases level of all enchantments (including one granted by level 1 gem)
-* removes all curses and repairs for half the damage |
-| conditions:      | elemental item, water element, level 1 |
+| effect:          | increases level of all enchantments (including one granted by level 1 gem); also removes all curses and repairs for half the damage |
+| conditions: | item already has water gem imbued (level 1).      |
 | developer's tip: | apply this after you have all the enchantments you can fit onto a tool - with a boost to enchantment levels plus permanently limited repair cost, you get a powerful tool that will last forever. |
 
 | gem:             | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/air.png)  Air gem, level 2     |
 |:-----------------|:----------|
 | effect:          | acts as totem of undying in case of player's demise. upon activation, item reverts to being a level 1 elemental item (meaning that another gem may be added. |
-| conditions:      | elemental item, air element, level 1 |
+| conditions: | item already has air gem imbued (level 1).      |
 | developer's tip: | totem effect works from many slots (armor slots, curios slots, hotbar, offhand), so if you have a bunch of totems, put a few of these gems onto belt, jewelry, shovel. you're risking extra totems if you find yourself in peril that ToU doesn't work in, that's up to you. |
 
 | gem:             | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/fire.png)  Fire gem, level 2     |
 |:-----------------|:----------|
 | effect:          | protects wearer from fire and lava damage, but item durability will drop noticeably every second. |
-| conditions:      | elemental item, fire element, level 1 |
-| note: | works as long as the item has more than 16 hp. so, for example, if the player has two armor pieces with fire element of level 2 and jumps 
-into lava, durability of first armor piece will drop until it falls below 16hp. then, the second armor piece starts taking damage. once it drops below 16 durability points, player starts taking damage normally. |
+| conditions: | item already has fire gem imbued (level 1).      |
+| note: | works as long as the item has more than 16 hp. so, for example, if the player has two armor pieces with fire element of level 2 and jumps into lava, durability of first armor piece will drop until it falls below 16hp. then, the second armor piece starts taking damage. once it drops below 16 durability points, player starts taking damage normally. |
 | developer's tip: | you should have at least one armor piece with this gem's essence. while it will save you from short dips into lava, it doesn't grant permanent immunity - you have several seconds and then you're toast. if you fall into the lava sea and shores are far away, dive down and make a pillar upwards. |
 
 
