@@ -1,7 +1,7 @@
 Welcome to the *Tears of Gaia* wiki!
 
 #### Information for players
-Click this to get abridged info - intended to tell you what the mod is about without spoiling the gameplay. Some things should be discovered in the game.
+Click this to get abridged info - intended to tell you what the mod is about without spoiling the gameplay. Some things should be discovered inside the game.
 
 [info for players](Info-for-players)
 
