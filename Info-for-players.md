@@ -13,3 +13,18 @@ There is no worldgen. These special gems drop when player mines a diamond or eme
 ### Gem usage and effects
 
 Gem's essence can be imbued into your tools and armor on an anvil for a cost of 1 xp level. You can not mix elements or replace them.
+
+Short summary of gem effects:
+| element             | effect |
+|:-----------------|:----------|
+| ![earth](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/earth.png) | lasts longer. |
+| ![water](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/water.png) | anvil repair cost limited. |
+| ![air](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/air.png) | item floats up when dropped into void. |
+| ![fire](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/fire.png) | item doesn't burn in fire/lava. |
+| (all) | in addition to element-specific traits, elemental tools never despawn. that includes thrown tridents/javelins. |
+
+### Beyond the basics
+
+Mod adds two enchantments that you really want on your main tools.
+
+And beyond four gems listed above are four more. Level 2 gems are optional (can be disabled in config) and a lot more usable than level 1 gems while not being overpowered (not sure about water one).
