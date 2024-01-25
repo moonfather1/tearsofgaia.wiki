@@ -3,7 +3,7 @@ This mod adds four gems that you can use to add special properties to your tools
 
 But - this isn't a mod that will take over your tools and armor - quite the opposite - your tools stay what they are... except they may be fire immune if you imbued fire element into a tool; or your pickaxe will float up if it falls into void (strap for saving the player not included). But that's that - your tools stay what they were; they can break (don't allow that, these gems are rare), they can be destroyed by elements...
 
-This mod is mainly intended to be used with vanilla tools/armor. It will work fine with Tetra tools (some things are different, [read here](Elemental-tetra-tools)) or Silent gear tools. You can not imbue elemental essences into Tinker's tools, those can already have any property you want and we didn't know where to go with that.
+This mod is mainly intended to be used with vanilla tools/armor. It will work fine with Tetra tools (some things are different, [read here](#elemental-tetra-tools)) or Silent gear tools. You can not imbue elemental essences into Tinker's tools, those can already have any property you want and we didn't know where to go with that.
 
 ## Obtaining gems
 
@@ -91,8 +91,8 @@ We implemented special abilities for some essences as the original ones didn't m
 
 | element             | level | effect |
 |:-----------------|:----------|:----------|
-| ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/earth.png) | 1 | poison effect blocked at the cost of durability. chance configurable (very high by default). another item may block effect that firs item failed to block. |
-| ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/water.png) | 1 | wither effect blocked at the cost of durability. chance configurable (very high by default). another item may block effect that firs item failed to block. |
+| ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/earth.png) | 1 | poison effect blocked at the cost of durability. chance configurable (very high by default). another item may block effect that first item failed to block. |
+| ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/water.png) | 1 | wither effect blocked at the cost of durability. chance configurable (very high by default). another item may block effect that first item failed to block. |
 | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/air.png) | 1 | no change. |
 | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/fire.png) | 1 | chance to deal double damage. configurable. |
 | ![](https://raw.githubusercontent.com/moonfather1/tearsofgaia/forge1165/src/main/resources/assets/tearsofgaia/textures/items/earth.png) | 2 | no change |
